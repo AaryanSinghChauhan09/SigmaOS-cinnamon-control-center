@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cinnamon-control-center-maintenance
-description: Maintain SigmaOS-cinnamon-control-center (system): Cinnamon control center component for SigmaOS
+description: "Maintain SigmaOS-cinnamon-control-center (system): Cinnamon control center component for SigmaOS"
 ---
 
 # SigmaOS-cinnamon-control-center Maintenance & Parity Skill
