@@ -1,10 +1,16 @@
-// Integration test for SigmaOS-cinnamon-control-center
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use sigmaos_cinnamon_control_center as _;
+use sigmaos_cinnamon_control_center::Registry;
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn registry_rejects_empty_entry() {
+    // Arrange
+    let mut reg = Registry::new();
+
+    // Act
+    let err = reg.register("", "desc");
+
+    // Assert
+    assert!(err.is_err());
 }

@@ -6,6 +6,8 @@
 //! Store: `--store PATH`, `$SIGMAOS_CINNAMON_CONTROL_CENTER_STORE`, else
 //! `$XDG_STATE_HOME/sigmaos/cinnamon-control-center.db`.
 
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 use sigmaos_cinnamon_control_center::Registry;
 use std::path::PathBuf;
 use std::process::ExitCode;
