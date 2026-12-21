@@ -7,7 +7,7 @@ description = "Cinnamon control-center settings modules port"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cinnamon-control-center"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
