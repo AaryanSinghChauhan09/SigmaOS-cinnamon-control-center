@@ -3,7 +3,7 @@ name = "SigmaOS-cinnamon-control-center"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Cinnamon control center component for SigmaOS"
+description = "Cinnamon control-center settings modules port"
 upstream = []
 
 [contract]
