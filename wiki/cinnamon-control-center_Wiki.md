@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon-control-center Component Wiki
 
-Cinnamon control center component for SigmaOS
+Cinnamon control-center settings modules port
 
 ## Component contract
 
