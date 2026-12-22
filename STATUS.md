@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Cinnamon control center component for SigmaOS
+- **Description:** Cinnamon control-center settings modules port
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cinnamon-control-center` · Version `0.1.0` · Kind `configurator` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon-control-center
 
-- **Description:** Cinnamon control center component for SigmaOS
+- **Description:** Cinnamon control-center settings modules port
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~320 non-empty LOC
 - **Tests:** `tests/` present
