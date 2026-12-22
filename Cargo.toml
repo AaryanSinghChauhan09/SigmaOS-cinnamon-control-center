@@ -3,7 +3,7 @@ name = "sigmaos_cinnamon_control_center"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS cinnamon-control-center component SigmaOS-native component"
+description = "Cinnamon control-center settings modules port"
 
 [lib]
 name = "sigmaos_cinnamon_control_center"
