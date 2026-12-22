@@ -4,7 +4,7 @@ Cinnamon control-center settings modules port
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-cinnamon-control-center`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
