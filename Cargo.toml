@@ -3,6 +3,7 @@ name = "sigmaos_cinnamon_control_center"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center"
 description = "Cinnamon control-center settings modules port"
 
 [lib]
