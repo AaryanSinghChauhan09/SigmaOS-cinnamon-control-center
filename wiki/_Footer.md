@@ -1,0 +1,1 @@
+**SigmaOS-cinnamon-control-center** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
