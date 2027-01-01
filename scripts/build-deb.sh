@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Cinnamon control-center settings modules port
- Cinnamon control-center settings modules port
+ SigmaOS component: Cinnamon control-center settings modules port
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
