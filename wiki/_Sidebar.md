@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [cinnamon-control-center_Wiki](cinnamon-control-center_Wiki.md) — SigmaOS-cinnamon-control-center Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cinnamon-control-center — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-cinnamon-control-center — Regression Matrix
 - [SIGMAOS-CINNAMON-CONTROL-CENTER_Wiki](SIGMAOS-CINNAMON-CONTROL-CENTER_Wiki.md) — SigmaOS-SigmaOS-cinnamon-control-center Component Wiki
 
